@@ -2,7 +2,7 @@ To contribute to `cryoDRGN`, we recommend the following steps:
 
 - Clone and check out the `develop` branch of `cryoDRGN`.
 
-- Create an activate a new conda environment with Python 3.8 or 3.9 (preferred)
+- Create and activate a new conda environment with Python 3.8 or 3.9 (preferred)
 ```
           conda create --name cryodrgn python=3.9 && conda activate cryodrgn
 ```
